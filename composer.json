@@ -1,0 +1,19 @@
+{
+    "name": "andre/psite",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+           
+        }
+    },
+    "authors": [
+        {
+            "name": "Andre Baido",
+            "email": "dedezinhobaido@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "bramus/router": "~1.6"
+    }
+}
